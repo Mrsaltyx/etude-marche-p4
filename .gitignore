@@ -1,0 +1,18 @@
+# Données volumineuses (téléchargement public FAO, voir README)
+DisponibiliteAlimentaire_2017.csv
+data/raw/
+*.zip
+
+# Secrets / environnement
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
